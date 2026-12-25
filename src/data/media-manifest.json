@@ -1,0 +1,250 @@
+[
+  {
+    "id": "media-01",
+    "type": "image",
+    "src": "./media/00c6bb69-fc84-41a8-bcbc-461f0886454c.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  },
+  {
+    "id": "media-02",
+    "type": "image",
+    "src": "./media/05e660da-7160-4af8-80e4-b25a57d26757.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un sourire qui éclaire les souvenirs.",
+    "captionVi": "Nụ cười làm bừng sáng cả miền ký ức."
+  },
+  {
+    "id": "media-03",
+    "type": "image",
+    "src": "./media/0cd91044-86df-4714-b393-5b6d8bd97779.jpg",
+    "orientation": "landscape",
+    "captionFr": "La douceur d’un moment partagé.",
+    "captionVi": "Sự dịu dàng của những phút giây bên nhau."
+  },
+  {
+    "id": "media-04",
+    "type": "image",
+    "src": "./media/12a727c3-0d5f-4e1e-987a-547ff661ab3f.jpg",
+    "orientation": "square",
+    "captionFr": "Comme une page de carnet qu’on relit avec tendresse.",
+    "captionVi": "Như trang lưu bút khẽ mở lại bằng tất cả yêu thương."
+  },
+  {
+    "id": "media-05",
+    "type": "image",
+    "src": "./media/1387cf5a-2b5e-4531-b8b6-af0e4a0ee71e.jpg",
+    "orientation": "portrait",
+    "captionFr": "Petite étincelle de joie, gardée précieusement.",
+    "captionVi": "Một tia nắng nhỏ của niềm vui, được cất giữ nâng niu."
+  },
+  {
+    "id": "media-06",
+    "type": "image",
+    "src": "./media/16ea47e2-39f3-4e6b-aac9-f0e5a2e3595a.jpg",
+    "orientation": "portrait",
+    "captionFr": "Là où le temps ralentit juste pour nous.",
+    "captionVi": "Nơi thời gian như chậm lại chỉ để giữ trọn khoảnh khắc này."
+  },
+  {
+    "id": "media-07",
+    "type": "image",
+    "src": "./media/1db90136-e0bf-4451-89ea-3a27cb75b0e1.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  },
+  {
+    "id": "media-08",
+    "type": "image",
+    "src": "./media/1e3fcde3-9583-4186-8795-b9128a11fd4b.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un sourire qui éclaire les souvenirs.",
+    "captionVi": "Nụ cười làm bừng sáng cả miền ký ức."
+  },
+  {
+    "id": "media-09",
+    "type": "image",
+    "src": "./media/337a2e9e-3a62-4104-a386-ece1444ff38e.jpg",
+    "orientation": "portrait",
+    "captionFr": "La douceur d’un moment partagé.",
+    "captionVi": "Sự dịu dàng của những phút giây bên nhau."
+  },
+  {
+    "id": "media-10",
+    "type": "image",
+    "src": "./media/34decede-a926-45df-91c5-e35e503d11f1.jpg",
+    "orientation": "landscape",
+    "captionFr": "Comme une page de carnet qu’on relit avec tendresse.",
+    "captionVi": "Như trang lưu bút khẽ mở lại bằng tất cả yêu thương."
+  },
+  {
+    "id": "media-11",
+    "type": "video",
+    "src": "./media/378d82d6-69f4-4b21-a4d5-4c9f22718f8b.mp4",
+    "orientation": "portrait",
+    "captionFr": "Petite étincelle de joie, gardée précieusement.",
+    "captionVi": "Một tia nắng nhỏ của niềm vui, được cất giữ nâng niu."
+  },
+  {
+    "id": "media-12",
+    "type": "image",
+    "src": "./media/3e77c5e3-6a23-4444-9cf1-cfbdd2cde439.jpg",
+    "orientation": "portrait",
+    "captionFr": "Là où le temps ralentit juste pour nous.",
+    "captionVi": "Nơi thời gian như chậm lại chỉ để giữ trọn khoảnh khắc này."
+  },
+  {
+    "id": "media-13",
+    "type": "image",
+    "src": "./media/527ee16c-3bf7-4adf-bee2-ecfe8854d79b.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  },
+  {
+    "id": "media-14",
+    "type": "image",
+    "src": "./media/7384e89e-9df5-485a-9a15-5fa8247f7fcd.jpg",
+    "orientation": "landscape",
+    "captionFr": "Un sourire qui éclaire les souvenirs.",
+    "captionVi": "Nụ cười làm bừng sáng cả miền ký ức."
+  },
+  {
+    "id": "media-15",
+    "type": "video",
+    "src": "./media/749d8176-9600-4a49-bffb-dc351dd71852.mp4",
+    "orientation": "portrait",
+    "captionFr": "La douceur d’un moment partagé.",
+    "captionVi": "Sự dịu dàng của những phút giây bên nhau."
+  },
+  {
+    "id": "media-16",
+    "type": "image",
+    "src": "./media/99d67196-2b65-4e7e-b9fb-650592ce96e5.jpg",
+    "orientation": "landscape",
+    "captionFr": "Comme une page de carnet qu’on relit avec tendresse.",
+    "captionVi": "Như trang lưu bút khẽ mở lại bằng tất cả yêu thương."
+  },
+  {
+    "id": "media-17",
+    "type": "image",
+    "src": "./media/9b6d8525-7a2d-4568-80b2-327d8930e12e.jpg",
+    "orientation": "portrait",
+    "captionFr": "Petite étincelle de joie, gardée précieusement.",
+    "captionVi": "Một tia nắng nhỏ của niềm vui, được cất giữ nâng niu."
+  },
+  {
+    "id": "media-18",
+    "type": "image",
+    "src": "./media/a42ac3ac-c551-437d-b862-205af4a55385.jpg",
+    "orientation": "portrait",
+    "captionFr": "Là où le temps ralentit juste pour nous.",
+    "captionVi": "Nơi thời gian như chậm lại chỉ để giữ trọn khoảnh khắc này."
+  },
+  {
+    "id": "media-19",
+    "type": "image",
+    "src": "./media/a9b1ab77-d893-4b14-a769-5efcfb8955d9.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  },
+  {
+    "id": "media-20",
+    "type": "image",
+    "src": "./media/b09d07e3-718c-4fe9-bf7e-bbe9176d4c64.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un sourire qui éclaire les souvenirs.",
+    "captionVi": "Nụ cười làm bừng sáng cả miền ký ức."
+  },
+  {
+    "id": "media-21",
+    "type": "image",
+    "src": "./media/bd119c4c-09c4-482c-9c2c-520c938266d2.jpg",
+    "orientation": "portrait",
+    "captionFr": "La douceur d’un moment partagé.",
+    "captionVi": "Sự dịu dàng của những phút giây bên nhau."
+  },
+  {
+    "id": "media-22",
+    "type": "image",
+    "src": "./media/d101c95c-cd39-4558-b6aa-a5a7a33fb09b.jpg",
+    "orientation": "landscape",
+    "captionFr": "Comme une page de carnet qu’on relit avec tendresse.",
+    "captionVi": "Như trang lưu bút khẽ mở lại bằng tất cả yêu thương."
+  },
+  {
+    "id": "media-23",
+    "type": "image",
+    "src": "./media/d26931c9-eb38-41c3-b80b-3396f0d94151.jpg",
+    "orientation": "portrait",
+    "captionFr": "Petite étincelle de joie, gardée précieusement.",
+    "captionVi": "Một tia nắng nhỏ của niềm vui, được cất giữ nâng niu."
+  },
+  {
+    "id": "media-24",
+    "type": "image",
+    "src": "./media/d40d64f9-6db0-4db1-872d-5616a2e907ed.jpg",
+    "orientation": "landscape",
+    "captionFr": "Là où le temps ralentit juste pour nous.",
+    "captionVi": "Nơi thời gian như chậm lại chỉ để giữ trọn khoảnh khắc này."
+  },
+  {
+    "id": "media-25",
+    "type": "image",
+    "src": "./media/f9dfaab1-81fe-4d5e-8782-8e745485b785.jpg",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  },
+  {
+    "id": "media-26",
+    "type": "video",
+    "src": "./media/lv_7654071293335129351_20261213221729.mp4",
+    "orientation": "portrait",
+    "captionFr": "Un sourire qui éclaire les souvenirs.",
+    "captionVi": "Nụ cười làm bừng sáng cả miền ký ức."
+  },
+  {
+    "id": "media-27",
+    "type": "video",
+    "src": "./media/lv_7678323734830304533_20261213230747.mp4",
+    "orientation": "portrait",
+    "captionFr": "La douceur d’un moment partagé.",
+    "captionVi": "Sự dịu dàng của những phút giây bên nhau."
+  },
+  {
+    "id": "media-28",
+    "type": "video",
+    "src": "./media/lv_7681574871096200469_20261213224125.mp4",
+    "orientation": "portrait",
+    "captionFr": "Comme une page de carnet qu’on relit avec tendresse.",
+    "captionVi": "Như trang lưu bút khẽ mở lại bằng tất cả yêu thương."
+  },
+  {
+    "id": "media-29",
+    "type": "video",
+    "src": "./media/lv_7698837202377215253_20261213220219.mp4",
+    "orientation": "portrait",
+    "captionFr": "Petite étincelle de joie, gardée précieusement.",
+    "captionVi": "Một tia nắng nhỏ của niềm vui, được cất giữ nâng niu."
+  },
+  {
+    "id": "media-30",
+    "type": "video",
+    "src": "./media/lv_7705299890636688692_20261214004823.mp4",
+    "orientation": "portrait",
+    "captionFr": "Là où le temps ralentit juste pour nous.",
+    "captionVi": "Nơi thời gian như chậm lại chỉ để giữ trọn khoảnh khắc này."
+  },
+  {
+    "id": "media-31",
+    "type": "video",
+    "src": "./media/lv_7717817886680616244_20261213220940.mp4",
+    "orientation": "portrait",
+    "captionFr": "Un instant suspendu dans la lumière du jour.",
+    "captionVi": "Một khoảnh khắc lặng yên trong ánh nắng dịu."
+  }
+]

@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --color-winter-deep: #0B131E;
+  --color-winter-mid: #142334;
+  --color-champagne: #C9A25B;
+  --color-burgundy: #8F2D36;
+  --color-cream: #F4EFE6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0B131E;
+    color: #F4EFE6;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle paper grain & winter vignette */
+.winter-backdrop {
+  background: radial-gradient(ellipse at 50% 0%, #192b40 0%, #142334 38%, #0B131E 100%);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B131E;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 91, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 162, 91, 0.6);
+}
